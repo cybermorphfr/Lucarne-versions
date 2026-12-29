@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="aurora" tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/aurora.jpg" group-title="Lucarne",Aurora TV
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/aurora.m3u8
+#EXTINF:-1 tvg-id="tides" tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/tides.jpg" group-title="Lucarne",Tides TV
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/tides.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/aurora.jpg" group-title="Lucarne",Aurora
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/aurora.mp4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/tides.jpg" group-title="Lucarne",Tides
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/tides.mp4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/life.jpg" group-title="Lucarne",Life
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/life.mp4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.jpg" group-title="Lucarne",Fractal
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.mp4
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.jpg" group-title="Lucarne",Kaleido S01E01
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/aurora.mp4?e=1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.jpg" group-title="Lucarne",Kaleido S01E02
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/tides.mp4?e=2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.jpg" group-title="Lucarne",Kaleido S01E03
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/life.mp4?e=3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.jpg" group-title="Lucarne",Kaleido S01E04
+https://raw.githubusercontent.com/cybermorphfr/Lucarne-versions/main/essai/fractal.mp4?e=4
